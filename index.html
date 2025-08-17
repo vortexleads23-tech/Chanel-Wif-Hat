@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Chanel Wif Hat — Cozy Crypto Vibes</title>
+  <meta name="description" content="Official starter site for Chanel Wif Hat. Cozy meme energy, soft pink palette, and clear links to socials and contract." />
+  <link rel="preload" href="assets/chanel-hat-1.jpg" as="image" />
+  <style>
+    :root {
+      --pink:#f6cfd9;
+      --pink-2:#f0b6c5;
+      --cream:#fff8f8;
+      --ink:#1e1e24;
+      --muted:#6b6b76;
+      --ring:#ffdee9;
+      --card:#ffffff;
+      --shadow:0 10px 30px rgba(0,0,0,.08);
+      --radius:18px;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin:0; padding:0; background:var(--cream); color:var(--ink); font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, Apple Color Emoji, Segoe UI Emoji; }
+    a { color: #c81e6e; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container { width: min(1100px, 92vw); margin: 0 auto; }
+    header.nav {
+      position: sticky; top:0; z-index: 40; backdrop-filter: blur(6px);
+      background: rgba(255, 240, 245, .7); border-bottom: 1px solid #f3d9e2;
+    }
+    .nav-inner { display:flex; align-items:center; justify-content:space-between; padding: 14px 0; gap: 16px;}
+    .brand { display:flex; align-items:center; gap:12px; font-weight:700; letter-spacing:.2px; }
+    .brand img { width:42px; height:42px; border-radius:12px; box-shadow: var(--shadow); object-fit:cover; }
+    .nav-actions { display:flex; align-items:center; gap:12px; }
+    .btn { padding:12px 16px; border-radius:14px; border:1px solid #eac2cf; background:#fff; box-shadow: var(--shadow); font-weight:600; }
+    .btn.primary { background:linear-gradient(180deg,#ffe4ec,#ffd3e3); border-color:#ffc7da; }
+    .btn.ghost { background:transparent; border-color:#f0cddd; }
+    .contract-pill { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; background:#fff; border:1px dashed #e8c2d3; border-radius: 12px; padding:10px 12px; display:flex; align-items:center; gap:10px; box-shadow: var(--shadow);}
+    .copy { cursor:pointer; padding:8px 10px; border-radius:10px; border:1px solid #efcfe0; background: #fff; }
+    .hero { padding: 48px 0 24px; }
+    .hero-grid { display:grid; grid-template-columns: 1.1fr .9fr; gap:32px; align-items:center; }
+    .hero h1 { font-size: clamp(34px, 4.6vw, 62px); line-height:1.05; margin:0 0 8px; }
+    .hero p.lead { font-size: clamp(16px, 2.2vw, 20px); color:var(--muted); margin:0 0 18px; }
+    .frame { background:var(--card); border:1px solid #f1d2df; border-radius: var(--radius); box-shadow: var(--shadow); padding: 12px; }
+    .frame img { width:100%; height:auto; border-radius: 14px; display:block; }
+    section { padding: 56px 0; }
+    h2 { font-size: clamp(24px, 3.6vw, 36px); margin:0 0 16px; }
+    .card { background:var(--card); border:1px solid #f1d2df; border-radius: var(--radius); box-shadow: var(--shadow); padding:24px; }
+    .grid-3 { display:grid; grid-template-columns: repeat(3, 1fr); gap:18px; }
+    .how { list-style:none; padding-left: 0; margin: 0; }
+    .how li { margin: 10px 0; padding-left: 6px; }
+    footer { padding:28px 0 64px; color:#7a7180; }
+    .socials a { display:inline-flex; align-items:center; gap:10px; padding:10px 14px; border:1px solid #efcfe0; border-radius: 12px; background:#fff; box-shadow: var(--shadow); font-weight:600; }
+    .badge { display:inline-block; background:#ffeef4; border:1px solid #ffdbeb; padding:6px 10px; border-radius:999px; font-size:12px; font-weight:700; letter-spacing:.2px; }
+    @media (max-width: 860px) {
+      .hero-grid { grid-template-columns: 1fr; }
+      .grid-3 { grid-template-columns: 1fr; }
+      .nav-inner { flex-wrap: wrap; }
+    }
+  </style>
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <div class="brand">
+        <img src="assets/chanel-hat-1.jpg" alt="Chanel Wif Hat icon" />
+        <div>Chanel Wif Hat</div>
+      </div>
+      <div class="nav-actions">
+        <a class="btn ghost" href="#about">About</a>
+        <a class="btn ghost" href="#how">How to Buy</a>
+        <a class="btn primary" href="#contract">Copy Contract</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="badge">SOFT • COZY • PINK</span>
+          <h1>Cozy meme energy, knitted for the culture.</h1>
+          <p class="lead">Meet <strong>Chanel Wif Hat</strong> — the internet’s favorite cat in a chunky pink beanie. Built for fun. Powered by community.</p>
+          <div style="display:flex; gap:10px; flex-wrap:wrap; margin:16px 0 18px">
+            <a class="btn primary" href="#" aria-label="Buy">Buy (placeholder)</a>
+            <a class="btn" href="#price" aria-label="Chart">Live Price</a>
+            <a class="btn" href="https://x.com/chanel_wif_hat" target="_blank" rel="noopener">Follow on X</a>
+          </div>
+          <div id="contract" class="contract-pill">
+            <span>CA:</span>
+            <code id="ca">HfDzw3DYCcJyQfnUkTMWFKuyCQmveAbtba7CbHUKBAGS</code>
+            <button class="copy" onclick="copyCA()">Copy</button>
+          </div>
+          <small style="display:block; color:#8a8191; margin-top:8px">Solana SPL • Do your own research. Not financial advice.</small>
+        </div>
+        <div class="frame">
+          <img src="assets/chanel-hat-2.jpg" alt="Chanel the cat wearing the pink hat" />
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container grid-3">
+        <div class="card" style="grid-column: 1 / -1;">
+          <h2>About</h2>
+          
+<p><strong>Chanel Wif Hat</strong> began as a heart‑melting meme in the broader <em>wif hat</em> universe. As recounted by community posts, 
+the story goes that <code>@finnbags</code> placed the now‑iconic pink beanie on his cat, <strong>Chanel</strong> — a moment that instantly resonated with crypto culture and took off on X. 
+Supporters highlight the charm and simplicity of the origin: a beloved pet, a knitted hat, and a community ready to rally around something wholesome and fun.</p>
+<p>Since then, the community has been sharing art, edits, and posts celebrating Chanel, keeping the vibe light, positive, and unmistakably cozy.</p>
+
+          <p style="font-size:14px; color:#8a8191;">
+            Sources: Community posts on X highlighting the origin and vibe of Chanel Wif Hat.
+          </p>
+        </div>
+        <div class="card">
+          <h3 style="margin-top:0">Vibes</h3>
+          <p>Soft pink palette • wholesome memes • community-first energy.</p>
+        </div>
+        <div class="card">
+          <h3 style="margin-top:0">Token</h3>
+          <p>✔️ Contract published<br/>✔️ Renounce/LP details — add here<br/>✔️ Taxes — add here</p>
+        </div>
+        <div class="card">
+          <h3 style="margin-top:0">Utility</h3>
+          <p>Start simple: culture, art, and fun. Expand later with tools, merch, or mini-games.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="how">
+      <div class="container card">
+        <h2>How to Buy (Solana)</h2>
+        <ol class="how">
+          <li>Install a Solana wallet (e.g., Phantom) and fund with SOL.</li>
+          <li>Use a DEX (e.g., Jupiter) to swap SOL for <strong>CHANEL</strong> using the contract address above.</li>
+          <li>Confirm the correct token and slippage. Approve the transaction and you’re set.</li>
+        </ol>
+      </div>
+    </section>
+
+    
+    <section id="price">
+      <div class="container">
+        <h2>Live Price</h2>
+        <div class="card" style="padding:0;">
+          <iframe
+            src="https://dexscreener.com/solana/HfDzw3DYCcJyQfnUkTMWFKuyCQmveAbtba7CbHUKBAGS?embed=1"
+            style="width:100%; height:760px; border:0; border-radius:18px; overflow:hidden"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Chanel Wif Hat Live Price (Dexscreener)">
+          </iframe>
+        </div>
+        <small style="display:block; color:#8a8191; margin-top:10px">
+          If the widget doesn’t load, <a href="https://dexscreener.com/solana/HfDzw3DYCcJyQfnUkTMWFKuyCQmveAbtba7CbHUKBAGS" target="_blank" rel="noopener">open on Dexscreener</a>.
+        </small>
+      </div>
+    </section>
+    
+
+    <section id="socials">
+      <div class="container">
+        <h2>Socials</h2>
+        <div class="card" style="display:flex; gap:12px; align-items:center; justify-content:space-between; flex-wrap:wrap;">
+          <div class="socials">
+            <a href="https://x.com/chanel_wif_hat" target="_blank" rel="noopener" aria-label="X link">
+              <span>🐦‍⬛ X / @chanel_wif_hat</span>
+            </a>
+          </div>
+          <span class="badge">More coming soon</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px;">
+        <small>© <span id="year"></span> Chanel Wif Hat — community project.</small>
+        <small>Made with 💗 &amp; cozy yarn.</small>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function copyCA() {
+      const text = document.getElementById('ca').textContent.trim();
+      navigator.clipboard.writeText(text).then(() => {
+        const btns = document.getElementsByClassName('copy');
+        for (const b of btns) { b.textContent = 'Copied!'; setTimeout(() => b.textContent = 'Copy', 1500); }
+      });
+    }
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
